@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeroWaste Connect</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <span class="logo-icon">🌍</span>
+                <div>
+                    <h2>ZeroWaste Connect</h2>
+                    <small>Save Food • Save Lives</small>
+                </div>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="find-food.html">Find Food</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="ngo.html">NGO Partners</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="documentation.html">Documentation</a></li>
+            </ul>
+         <button id="themeToggle">🌙</button>   
+
+        </nav>
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Connecting Surplus Food<br>with People in Need</h1>
+
+            <p>
+                Every meal matters. ZeroWaste Connect helps restaurants,
+                homes and organizations donate excess food to NGOs and
+                volunteers before it goes to waste.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="donate.html" class="btn primary-btn">
+                    Donate Food
+                </a>
+
+                <a href="find-food.html" class="btn secondary-btn">
+                    Find Food
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= STATISTICS ================= -->
+
+<section class="stats">
+
+    <div class="stat-box">
+        <h2 id="mealCount">25000+</h2>
+        <p>Meals Shared</p>
+    </div>
+
+    <div class="stat-box">
+        <h2 id="volunteerCount">1200+</h2>
+        <p>Volunteers</p>
+    </div>
+
+    <div class="stat-box">
+        <h2 id="ngoCount">150+</h2>
+        <p>NGO Partners</p>
+    </div>
+
+    <div class="stat-box">
+        <h2 id="cityCount">50+</h2>
+        <p>Cities Covered</p>
+    </div>
+
+</section>
+
+
+<!-- ================= HOW IT WORKS ================= -->
+
+<section class="how-it-works">
+
+    <h2>How ZeroWaste Connect Works</h2>
+
+    <div class="work-container">
+
+        <div class="work-card">
+            <div class="icon">🍱</div>
+            <h3>Donate Food</h3>
+            <p>Restaurants, homes and event organizers donate surplus food.</p>
+        </div>
+
+        <div class="work-card">
+            <div class="icon">🏢</div>
+            <h3>NGO Receives</h3>
+            <p>Nearby NGOs receive the donation request instantly.</p>
+        </div>
+
+        <div class="work-card">
+            <div class="icon">🚚</div>
+            <h3>Volunteer Pickup</h3>
+            <p>Registered volunteers collect the donated food safely.</p>
+        </div>
+
+        <div class="work-card">
+            <div class="icon">❤️</div>
+            <h3>Food Reaches People</h3>
+            <p>The food is distributed to people who need it most.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="why-us">
+
+    <h2>Why Choose ZeroWaste Connect?</h2>
+
+    <div class="why-container">
+
+        <div class="why-card">
+            <span>🌱</span>
+            <h3>Reduce Food Waste</h3>
+            <p>Help prevent perfectly edible food from ending up in landfills.</p>
+        </div>
+
+        <div class="why-card">
+            <span>❤️</span>
+            <h3>Feed Communities</h3>
+            <p>Support NGOs and ensure food reaches people in need.</p>
+        </div>
+
+        <div class="why-card">
+            <span>🌍</span>
+            <h3>Protect Environment</h3>
+            <p>Reducing food waste also helps reduce carbon emissions.</p>
+        </div>
+
+        <div class="why-card">
+            <span>🤝</span>
+            <h3>Volunteer Network</h3>
+            <p>Connect with volunteers who help deliver donated food quickly.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= IMPACT CALCULATOR ================= -->
+
+<section class="calculator">
+
+    <h2>Food Donation Impact Calculator</h2>
+
+    <p>Enter the number of meal boxes you wish to donate.</p>
+
+    <input
+        type="number"
+        id="mealInput"
+        placeholder="Example: 25">
+
+    <button onclick="calculateImpact()">
+        Calculate Impact
+    </button>
+
+    <div id="result"></div>
+
+</section>
+<!-- ================= SUCCESS STORIES ================= -->
+
+<section class="success">
+
+    <h2>Success Stories</h2>
+
+    <div class="success-container">
+
+        <div class="story-card">
+            <h3>🍽 Wedding Food Donation</h3>
+            <p>
+                A wedding hall donated surplus meals that were distributed to
+                a nearby shelter, helping over 150 people.
+            </p>
+        </div>
+
+        <div class="story-card">
+            <h3>🏨 Restaurant Partnership</h3>
+            <p>
+                Local restaurants now donate extra food daily instead of
+                throwing it away, reducing food waste significantly.
+            </p>
+        </div>
+
+        <div class="story-card">
+            <h3>🤝 Volunteer Support</h3>
+            <p>
+                Volunteers helped deliver fresh meals quickly, ensuring food
+                reached people while it was still safe to eat.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <h3>🌍 ZeroWaste Connect</h3>
+
+            <p>
+                Connecting surplus food with people in need through
+                community support and technology.
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="donate.html">Donate</a>
+            <a href="find-food.html">Find Food</a>
+            <a href="volunteer.html">Volunteer</a>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>📍 Bengaluru, Karnataka</p>
+
+            <p>📧 support@zerowasteconnect.com</p>
+
+            <p>📞 +91 9876543210</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 ZeroWaste Connect | Frontend Web Development Competition
+
+    </p>
+
+</footer>
+<i class="fas fa-globe"></i>
+
+<i class="fas fa-hand-holding-heart"></i>
+
+<i class="fas fa-utensils"></i>
+
+<i class="fas fa-users"></i>
+
+<i class="fas fa-leaf"></i>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
