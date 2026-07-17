@@ -1,0 +1,37 @@
+@media(max-width:768px){
+
+.navbar{
+
+flex-direction:column;
+
+}
+
+.nav-links{
+
+flex-direction:column;
+
+margin-top:20px;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+}
