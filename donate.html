@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Donate Food | ZeroWaste Connect</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/responsive.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<span class="logo-icon">🌍</span>
+
+<div>
+
+<h2>ZeroWaste Connect</h2>
+
+<small>Save Food • Save Lives</small>
+
+</div>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="donate.html" class="active">Donate</a></li>
+
+<li><a href="find-food.html">Find Food</a></li>
+
+<li><a href="volunteer.html">Volunteer</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<section class="donate-section">
+
+<h1>Donate Surplus Food</h1>
+
+<p>Fill in the details below to donate food.</p>
+
+<form id="donationForm">
+
+<input
+type="text"
+id="donor"
+placeholder="Donor Name"
+required>
+
+<input
+type="text"
+id="location"
+placeholder="Location"
+required>
+
+<select id="category">
+
+<option>Rice</option>
+
+<option>Vegetables</option>
+
+<option>Fruits</option>
+
+<option>Bakery</option>
+
+<option>Meals</option>
+
+<option>Beverages</option>
+
+</select>
+
+<input
+type="number"
+id="quantity"
+placeholder="Number of Meal Boxes"
+required>
+
+<input
+type="datetime-local"
+id="expiry"
+required>
+
+<textarea
+id="notes"
+placeholder="Additional Notes"></textarea>
+
+<button type="submit">
+
+Donate Now
+
+</button>
+
+</form>
+
+<div id="message"></div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
